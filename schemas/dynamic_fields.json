@@ -1,0 +1,12 @@
+{
+  "fields": [
+    "Full Name",
+    "Email",
+    "College",
+    "Degree",
+    "Skills",
+    "Years of Python Experience",
+    "ML Projects",
+    "Internships"
+  ]
+}

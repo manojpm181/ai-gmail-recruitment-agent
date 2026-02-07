@@ -1,0 +1,6 @@
+Name: Rahul Sharma
+Email: rahul.sharma@gmail.com
+Phone: 9876543210
+Skills: Python, Machine Learning, NLP, FastAPI
+Experience: 2 years as ML Engineer
+Education: B.Tech Computer Science
